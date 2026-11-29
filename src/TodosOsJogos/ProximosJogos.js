@@ -8,7 +8,7 @@ function jogos() {
     jogos.push({ "mandante": "Botafogo", "visitante": "Bangu", "golsMandante": "", "golsVisitante": "", "campeonato": "Carioca 2027", "data": "2027-01-17", "estadio": "Nilton Santos", "presente": false });
     jogos.push({ "mandante": "Botafogo", "visitante": "Sampaio Corrêa-RJ", "golsMandante": "", "golsVisitante": "", "campeonato": "Carioca 2027", "data": "2027-01-13", "estadio": "Nilton Santos", "presente": false });
     jogos.push({ "mandante": "Santos", "visitante": "Botafogo", "golsMandante": "", "golsVisitante": "", "campeonato": "Brasileirão 2026", "data": "2026-12-02", "estadio": "Vila Belmiro", "presente": false, "horario": "21:30" });
-    jogos.push({ "mandante": "Botafogo", "visitante": "Bahia", "golsMandante": "", "golsVisitante": "", "campeonato": "Brasileirão 2026", "data": "2026-11-28", "estadio": "Nilton Santos", "presente": false, "horario": "21:00" });
+    jogos.push({ "mandante": "Botafogo", "visitante": "Bahia", "golsMandante": 1, "golsVisitante": 2, "campeonato": "Brasileirão 2026", "data": "2026-11-28", "estadio": "Nilton Santos", "presente": true, "horario": "21:00" });
 
     jogos.sort(function (a, b) {
         return a.data < b.data ? -1 : a.data > b.data ? 1 : 0;
